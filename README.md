@@ -6,6 +6,8 @@ Welcome to my Network Engineering portfolio. This repository documents my practi
 
 My goal is to strengthen my technical networking skills through hands-on projects while working towards the **Cisco Certified Network Associate (CCNA)** certification.
 
+**Interactive portfolio:** [WORK. NOT WORDS. — Network Engineering & Cybersecurity Exhibition](https://ibrahimdaramola.pages.dev/)
+
 ## 👨‍💻 About Me
 
 I am an aspiring Network Engineer with a background in IT, Networking, and Cybersecurity.
